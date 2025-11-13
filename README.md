@@ -131,8 +131,5 @@ python simple_pipeline.py --mix examples/jackhammer.wav --target examples/harvar
 
 This project is developed as part of the Awetales Campus Drive Technical Task  — 2025.
 
-**Author**
 
-Chebrolu Chaithanaya Kumar
 
-Made with passion for clean AI pipelines.
