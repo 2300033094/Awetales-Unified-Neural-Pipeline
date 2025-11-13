@@ -64,30 +64,15 @@ Example JSON Output:
 [
 
   {
-
+  
     "speaker": "Target",
+    "start": 0.0,
+    "end": 3.345,
+    "text": "The stale smell of old gear lingers.",
+    "confidence": 1.0,
+    "score": 0.803,
+    "file": "examples/out\\target_0_3345.wav"
     
-    "start": 0.45,
-    
-    "end": 5.62,
-    
-    "text": "Hello, how are you?",
-    
-    "confidence": 0.97
-    
-  },
-  
-  {
-  
-    "speaker": "Speaker_B",
-    
-    "start": 5.63,
-    
-    "end": 10.25,
-    
-    "text": "I'm doing well, thank you.",
-    
-    "confidence": 0.95
   }
   
 ]
